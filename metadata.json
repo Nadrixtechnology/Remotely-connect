@@ -1,0 +1,6 @@
+{
+  "name": "Calculator",
+  "description": "Precision calculator utility with configurable workspace profiles, hardware remote builder, USB OTG firmware flashing, and BLE background control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

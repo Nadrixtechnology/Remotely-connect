@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">Calculator</string>
+    <string name="alias_notes_name">Notes</string>
+    <string name="alias_calendar_name">Calendar</string>
+
+    <!-- Accessibility Service -->
+    <string name="accessibility_service_label">Utility Shortcut Service</string>
+    <string name="accessibility_service_description">Executes configured global navigation actions and custom shortcut macros when triggered by a paired Bluetooth Low Energy hardware remote.</string>
+
+    <!-- Foreground Notification Defaults -->
+    <string name="notif_channel_id">stealth_ble_channel</string>
+    <string name="notif_channel_name">Background Utility Service</string>
+    <string name="notif_default_title_calc">Calculator Service</string>
+    <string name="notif_default_title_notes">Notes Sync Service</string>
+    <string name="notif_default_title_calendar">Calendar Reminder Service</string>
+    <string name="notif_default_text_idle">Ready in background</string>
+    <string name="notif_default_text_connected">Connected</string>
+    <string name="notif_default_text_scanning">Standing by</string>
+
+    <!-- Calculator UI -->
+    <string name="cd_history">Calculation history</string>
+    <string name="cd_backspace">Delete last digit</string>
+    <string name="cd_close">Close</string>
+    <string name="calc_history_title">History</string>
+    <string name="calc_history_empty">No calculations yet</string>
+    <string name="calc_clear_history">Clear</string>
+    <string name="calc_error">Error</string>
+
+    <!-- Admin Dashboard -->
+    <string name="admin_title">Control Workbench</string>
+    <string name="admin_tab_status">Status</string>
+    <string name="admin_tab_builder">Builder</string>
+    <string name="admin_tab_flasher">Flasher</string>
+    <string name="admin_tab_macros">Macros</string>
+    <string name="admin_tab_stealth">Stealth</string>
+    <string name="action_lock_return">Lock &amp; Exit</string>
+    <string name="action_grant_permissions">Grant Permissions</string>
+    <string name="action_open_accessibility">Open Accessibility Settings</string>
+</resources>

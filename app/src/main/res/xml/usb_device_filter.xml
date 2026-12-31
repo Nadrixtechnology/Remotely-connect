@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Silicon Labs CP210x (CP2102 / CP2102N / CP2104 / CP2105 / CP2108) -->
+    <usb-device vendor-id="4292" product-id="60000" />
+    <usb-device vendor-id="4292" product-id="60016" />
+    <usb-device vendor-id="4292" product-id="60017" />
+    <usb-device vendor-id="4292" product-id="60032" />
+
+    <!-- WCH CH340 / CH341 / CH9102 / CH343 -->
+    <usb-device vendor-id="6790" product-id="29987" />
+    <usb-device vendor-id="6790" product-id="21795" />
+    <usb-device vendor-id="6790" product-id="21972" />
+    <usb-device vendor-id="6790" product-id="21971" />
+
+    <!-- FTDI FT232R / FT231X / FT2232 / FT4232 -->
+    <usb-device vendor-id="1027" product-id="24577" />
+    <usb-device vendor-id="1027" product-id="24592" />
+    <usb-device vendor-id="1027" product-id="24593" />
+    <usb-device vendor-id="1027" product-id="24596" />
+    <usb-device vendor-id="1027" product-id="24597" />
+
+    <!-- Espressif Native USB-Serial/JTAG & CDC (ESP32-S2 / ESP32-S3 / ESP32-C3 / ESP32-C6) -->
+    <usb-device vendor-id="12346" product-id="4097" />
+    <usb-device vendor-id="12346" product-id="2" />
+    <usb-device vendor-id="12346" product-id="4098" />
+    <usb-device vendor-id="12346" product-id="16385" />
+</resources>
